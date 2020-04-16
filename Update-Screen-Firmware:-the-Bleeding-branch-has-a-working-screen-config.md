@@ -1,3 +1,4 @@
-Update Screen Firmware: the Bleeding branch has a working screen config! https://github.com/InsanityAutomation/Marlin/blob/CrealityDwin2.0_Bleeding/CR-XABL_Screens_V2Rev2.7z
+Update Screen Firmware: the Bleeding branch has a working screen config
+https://github.com/Jbchow/Marlin/blob/CrealityDwin2.0_Bleeding-E5P-jbchow-Only/CR-XABL_Screens_V2Rev2.7z
 
 Format sd card that came with printer to fat32 4k sectors (apparently it wont work if its not 4k sectors). copy the contents of the zip (DWIN_SET folder should be in the root of the sd card if this is done correctly) now remove the bottom cover from the printer plug in the sd card and wait till the top line says done. now remove the card and reboot the printer. Note: This version is designed for EXUI so it will not work with factory firmware.)
